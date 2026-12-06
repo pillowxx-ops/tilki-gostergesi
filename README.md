@@ -4,6 +4,8 @@ Ekranın üstünde, her zaman üstte duran küçük bir piksel sanat göstergesi
 **5 saatlik oturum** ve **haftalık** kullanım limitlerinden ne kadarını harcadığını gösterir.
 Bu sırada piksel bir ormanda yaşayan tilki seninle vakit geçirir.
 
+<p align="center"><img src="docs/ekran.png" alt="Gece sahnesinde tilki ve 5 saatlik / haftalık kullanım barları" width="540"></p>
+
 Tek bir PowerShell betiğidir (WPF). Kurulum, derleme ya da ek paket gerektirmez.
 
 ## Özellikler
