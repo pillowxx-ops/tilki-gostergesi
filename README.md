@@ -4,7 +4,7 @@ Ekranın üstünde, her zaman üstte duran küçük bir piksel sanat göstergesi
 **5 saatlik oturum** ve **haftalık** kullanım limitlerinden ne kadarını harcadığını gösterir.
 Bu sırada piksel bir ormanda yaşayan tilki seninle vakit geçirir.
 
-<p align="center"><img src="docs/ekran.png" alt="Gece sahnesinde tilki ve 5 saatlik / haftalık kullanım barları" width="540"></p>
+<p align="center"><img src="docs/tanitim.gif" alt="Tilkiye tıklama, besleme ve Tilkiye sor sohbetini gösteren kısa tanıtım" width="640"></p>
 
 Tek bir PowerShell betiğidir (WPF). Kurulum, derleme ya da ek paket gerektirmez.
 
@@ -21,6 +21,8 @@ Tek bir PowerShell betiğidir (WPF). Kurulum, derleme ya da ek paket gerektirmez
     tilki önce onay ister. Komut çalıştırma araçları her durumda kapalıdır
   - Hazır sorular ("Son değişiklikler" vb.), sohbet geçmişi (son 200 kayıt), klavye kısayolu
 - Gizle/göster sekmesi, sağ tık menüsü, sürükleyerek konumlandırma
+
+<p align="center"><img src="docs/ekran.png" alt="Gece sahnesinde tilki ve 5 saatlik / haftalık kullanım barları" width="540"></p>
 
 ## Kurulum (Windows)
 1. Bu klasörü istediğin bir yere koy.
