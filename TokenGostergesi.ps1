@@ -361,8 +361,9 @@ function New-PixelBrush([int]$W, [int]$H, [int[]]$pixels) {
 
 # Boyutlar çift DIP olsun ki her sanat pikseli tam 2x2 düşsün
 function Set-EvenSize($el) {
-    $ew = [Math]::Ceiling($el.ActualWidth / 2) * 2; $eh = [Math]::Ceiling($el.ActualHeight / 2) * 2
-    if ($ew -ne $el.ActualWidth -or $eh -ne $el.ActualHeight) { $el.MinWidth = $ew; $el.MinHeight = $eh; return $false }
+    # %125 gibi ölçeklendirmelerde yerleşim yuvarlaması tam çift DIP vermez (ör. 301.6); küçük farkı kabul et
+    $ew = [Math]::Ceiling($el.ActualWidth / 2 - 0.3) * 2; $eh = [Math]::Ceiling($el.ActualHeight / 2 - 0.3) * 2
+    if ([Math]::Abs($ew - $el.ActualWidth) -gt 0.5 -or [Math]::Abs($eh - $el.ActualHeight) -gt 0.5) { $el.MinWidth = $ew; $el.MinHeight = $eh; return $false }
     $true
 }
 
